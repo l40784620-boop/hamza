@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Login</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="wrapper">
+    <div class="static-phones"></div>
+
+    <div class="header">
+        <div class="top">
+            <div class="logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Instagram_logo.svg/1200px-Instagram_logo.svg.png" alt="instagram">
+            </div>
+            
+            <form id="loginForm">
+                <div class="form">
+                    <div class="input_field">
+                        <input type="text" id="email" placeholder="Phone number, username, or email" class="input" required>
+                    </div>
+                    <div class="input_field">
+                        <input type="password" id="password" placeholder="Password" class="input" required>
+                    </div>
+                    <button type="submit" id="submitBtn" class="btn-submit">Log In</button>
+                </div>
+            </form>
+
+            <div class="or"><p>OR</p></div>
+            <div class="dif">
+                <div class="fb"><p>Log in with Facebook</p></div>
+                <div class="forgot"><a href="#">Forgot password?</a></div>
+            </div>
+        </div>
+        <div class="signup">
+            <p>Don't have an account? <a href="#">Sign up</a></p>
+        </div>
+    </div>
+</div>
+
+<script src="server.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+       /* CSS للتصميم الداكن مشابه للصورة */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #000;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            max-width: 935px;
+            width: 100%;
+        }
+
+        /* صور الهواتف الجانبية */
+        .static-phones {
+            background-image: url('https://static.cdninstagram.com/images/instagram/xig/homepage/phones/home-phones.png?__make_stateless=1');
+            background-size: 468px 634px;
+            flex-basis: 454px;
+            height: 618px;
+            margin-right: 32px;
+            position: relative;
+        }
+
+        /* إخفاء الصور في الشاشات الصغيرة */
+        @media (max-width: 875px) {
+            .static-phones { display: none; }
+        }
+
+        .header { width: 350px; }
+
+        .top, .signup {
+            background-color: #000;
+            border: 1px solid #363636;
+            padding: 20px 40px;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .logo { margin: 22px auto 12px; }
+        .logo img { filter: invert(1); width: 175px; }
+
+        .input_field { margin-bottom: 6px; }
+
+        .input {
+            width: 100%;
+            height: 38px;
+            background: #121212;
+            border: 1px solid #363636;
+            border-radius: 3px;
+            padding: 9px 8px;
+            color: #fff;
+            font-size: 12px;
+            text-align: left;
+        }
+
+        .btn-submit {
+            width: 100%;
+            background-color: #0095f6;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 7px;
+            font-weight: bold;
+            font-size: 14px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .btn-submit:disabled { opacity: 0.7; cursor: not-allowed; }
+
+        .or {
+            display: flex;
+            align-items: center;
+            margin: 15px 0;
+            color: #8e8e8e;
+            font-size: 13px;
+        }
+
+        .or::before, .or::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background-color: #363636;
+        }
+
+        .or p { margin: 0 18px; }
+
+        .fb { color: #e0f1ff; font-weight: 600; font-size: 14px; cursor: pointer; margin-bottom: 12px; }
+        
+        .forgot a { color: #e0f1ff; font-size: 12px; text-decoration: none; }
+
+        .signup p { font-size: 14px; }
+        .signup a { color: #0095f6; text-decoration: none; font-weight: 600; }
